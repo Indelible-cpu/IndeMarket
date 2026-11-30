@@ -9,3 +9,4 @@ coverage/
 *-adminsdk-*.json
 *service-account*.json
 .firebase/
+firebase-key.json
