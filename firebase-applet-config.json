@@ -1,10 +1,10 @@
 {
-  "projectId": "indemarket-840de",
-  "appId": "1:541628217234:web:d1385ac661310b9568f34b",
-  "apiKey": "AIzaSyAO8X3K5zNaXygk2geHPkea13AKRmCin8c",
-  "authDomain": "indemarket-840de.firebaseapp.com",
-  "storageBucket": "indemarket-840de.firebasestorage.app",
-  "messagingSenderId": "541628217234",
-  "measurementId": "G-8KWWKCV43B",
+  "projectId": "inde-market",
+  "appId": "1:496511116735:web:809e5a0ff49c07379bad0a",
+  "apiKey": "AIzaSyCu2HDHCXyqmx5onqaHif93Tn0d7mHfhPM",
+  "authDomain": "inde-market.firebaseapp.com",
+  "storageBucket": "inde-market.firebasestorage.app",
+  "messagingSenderId": "496511116735",
+  "measurementId": "G-XPREVWSRZ0",
   "firestoreDatabaseId": "(default)"
 }
